@@ -143,6 +143,28 @@ footer a{color:var(--dourado-claro);font-weight:700}
   .hero{padding:48px 0 52px}
 }
 @media(max-width:520px){.passos{grid-template-columns:1fr}}
+
+/* --- hero com foto recortada (rembg) + reveal on scroll --- */
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;
+  background:linear-gradient(180deg,var(--marinho2),var(--marinho))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;
+  border:2px solid var(--dourado);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;
+  filter:drop-shadow(0 24px 34px rgba(30,51,80,.28))}
+.hero-card{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;margin-top:56px}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);
+  transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media(max-width:900px){.hero-card{grid-template-columns:1fr;gap:6px;margin-top:44px}}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -181,23 +203,34 @@ footer a{color:var(--dourado-claro);font-weight:700}
           <span>Avaliação 5,0 no Google</span>
         </div>
       </div>
-      <div class="hero-card">
-        <div class="aspas">“</div>
-        <blockquote>Cuidar de um benefício do INSS costuma vir acompanhado de dúvida, pressa e muita insegurança.</blockquote>
-        <p>É por isso que o atendimento aqui é próximo: você sabe o que está acontecendo com o seu caso, do primeiro contato até a decisão.</p>
-        <a href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Começar a conversa</a>
+      <div class="hero-foto reveal">
+        <div class="arco" aria-hidden="true"></div>
+        <div class="anel" aria-hidden="true"></div>
+        <img src="foto-recortada.svg" alt="Dra. Yahallel Saldivar, advogada previdenciária em Anápolis" width="720" height="960">
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="hero-card reveal">
+        <div>
+          <div class="aspas">“</div>
+          <blockquote>Cuidar de um benefício do INSS costuma vir acompanhado de dúvida, pressa e muita insegurança.</blockquote>
+        </div>
+        <div>
+          <p>É por isso que o atendimento aqui é próximo: você sabe o que está acontecendo com o seu caso, do primeiro contato até a decisão.</p>
+          <a href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Começar a conversa</a>
+        </div>
       </div>
     </div>
   </div>
 
   <section>
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Quando o INSS aperta</p>
         <h2>Situações que tiram o seu sono e têm caminho jurídico</h2>
         <p>Se você se reconhece em alguma destas situações, vale conversar antes de desistir do seu direito.</p>
       </div>
-      <div class="dor-grid">
+      <div class="dor-grid reveal-grupo">
         <div class="dor">
           <div class="num">01</div>
           <h3>Anos de contribuição e nenhuma certeza</h3>
@@ -219,32 +252,32 @@ footer a{color:var(--dourado-claro);font-weight:700}
 
   <section class="areas" id="areas">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Áreas de atuação</p>
         <h2>Em que posso ajudar você</h2>
         <p>Atuação focada em Direito Previdenciário, para o seu caso receber atenção de especialista.</p>
       </div>
-      <div class="area-linha">
+      <div class="area-linha reveal">
         <div class="n">01</div>
         <h3>Aposentadorias</h3>
         <p>Análise do seu tempo de contribuição e do melhor caminho para você se aposentar com segurança.</p>
       </div>
-      <div class="area-linha">
+      <div class="area-linha reveal">
         <div class="n">02</div>
         <h3>Pensões</h3>
         <p>Orientação para você e sua família nos momentos em que a proteção do INSS faz diferença.</p>
       </div>
-      <div class="area-linha">
+      <div class="area-linha reveal">
         <div class="n">03</div>
         <h3>Auxílio-doença e acidente</h3>
         <p>Acompanhamento quando a doença ou um acidente afasta você do trabalho e da renda.</p>
       </div>
-      <div class="area-linha">
+      <div class="area-linha reveal">
         <div class="n">04</div>
         <h3>Salário-maternidade</h3>
         <p>Informação clara e no tempo certo para você viver a chegada do bebê com tranquilidade.</p>
       </div>
-      <div class="area-linha">
+      <div class="area-linha reveal">
         <div class="n">05</div>
         <h3>Orientação previdenciária</h3>
         <p>Uma conversa para você entender os seus direitos antes de tomar qualquer decisão.</p>
@@ -257,11 +290,11 @@ footer a{color:var(--dourado-claro);font-weight:700}
 
   <section id="como-funciona">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Como funciona</p>
         <h2>Um caminho simples, do primeiro contato à decisão</h2>
       </div>
-      <div class="passos">
+      <div class="passos reveal-grupo">
         <div class="passo">
           <div class="n">1</div>
           <h3>Você chama no WhatsApp</h3>
@@ -288,7 +321,7 @@ footer a{color:var(--dourado-claro);font-weight:700}
 
   <section class="sobre" id="sobre">
     <div class="wrap sobre-grid">
-      <div class="foto-arco">
+      <div class="foto-arco reveal">
         <img src="foto-yahallel.svg" alt="Dra. Yahallel Saldivar, advogada previdenciária em Anápolis" width="720" height="960">
       </div>
       <div>
@@ -309,12 +342,12 @@ footer a{color:var(--dourado-claro);font-weight:700}
 
   <section class="dif">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head reveal">
         <p class="eyebrow">Diferenciais</p>
         <h2>Por que clientes confiam o caso aqui</h2>
         <p>Atendimento e acolhimento são as palavras que mais aparecem nas avaliações de quem já foi atendido.</p>
       </div>
-      <div class="dif-grid">
+      <div class="dif-grid reveal-grupo">
         <div class="dif-card">
           <h3>Acolhimento de verdade</h3>
           <p>Você é ouvido com paciência, no seu ritmo, sem pressa e sem termos difíceis.</p>
@@ -420,6 +453,26 @@ document.getElementById('formContato').addEventListener('submit',function(e){
   texto+=' Gostaria de orientação previdenciária.';
   window.open('https://wa.me/5562995585038?text='+encodeURIComponent(texto),'_blank');
 });
+</script>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  function mostrarTudo(){alvos.forEach(function(el){el.classList.add('visivel')});}
+  if(!('IntersectionObserver' in window)||
+     window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    mostrarTudo();
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+  /* failsafe: nada fica escondido em captura full-page ou rolagem rápida */
+  setTimeout(mostrarTudo,3500);
+})();
 </script>
 </body>
 </html>
