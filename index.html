@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Yahallel Saldivar | Direito Previdenciário em Anápolis</title>
+<meta name="description" content="Advocacia previdenciária em Anápolis/GO. Aposentadorias, pensões, auxílio-doença e acidente e salário-maternidade, com atendimento acolhedor e avaliação 5,0 no Google.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF6EF; --creme2:#F3EAD9; --dourado:#C9A227; --dourado-claro:#EAD9A8;
+  --marinho:#1E3350; --marinho2:#2C4A73; --texto:#2E3B4D; --suave:#66758A;
+  --verde:#1FA855; --verde-esc:#178A44; --branco:#FFFFFF;
+  --raio:18px; --sombra:0 18px 45px rgba(30,51,80,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--marinho);line-height:1.18;font-weight:600}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding-left:22px;padding-right:22px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12.5px;font-weight:800;color:#9A7B14}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--verde);color:#fff;font-weight:800;
+  padding:15px 26px;border-radius:999px;font-size:16px;box-shadow:0 10px 26px rgba(31,168,85,.32);
+  transition:transform .18s ease,background .18s ease;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--verde-esc);transform:translateY(-2px)}
+.btn-claro{background:var(--branco);color:var(--marinho);box-shadow:0 10px 26px rgba(30,51,80,.14)}
+.btn-claro:hover{background:var(--creme2)}
+.btn svg{width:20px;height:20px;flex:none}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid #EDE2CC}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .mono{width:46px;height:46px;flex:none;border-radius:13px;background:var(--marinho);color:var(--dourado-claro);
+  display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:18px}
+.brand b{font-family:'Fraunces',Georgia,serif;font-size:19px;color:var(--marinho);display:block;line-height:1.15}
+.brand small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#9A7B14;font-weight:800}
+nav{display:flex;align-items:center;gap:26px;font-weight:700;font-size:15px}
+nav a:hover{color:#9A7B14}
+.nav-cta{background:var(--verde);color:#fff;padding:11px 20px;border-radius:999px}
+.nav-cta:hover{background:var(--verde-esc);color:#fff}
+.menu-btn{display:none;background:var(--branco);border:1px solid #EDE2CC;border-radius:999px;
+  padding:10px 18px;font-weight:800;font-family:inherit;color:var(--marinho);cursor:pointer;white-space:nowrap;flex:none}
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--creme) 0%,var(--creme2) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:16px 0 20px}
+.hero h1 em{color:#9A7B14;font-style:italic}
+.hero p.lead{font-size:19px;color:var(--suave);max-width:34em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 26px}
+.provas{display:flex;flex-wrap:wrap;gap:10px}
+.provas span{background:var(--branco);border:1px solid #EDE2CC;border-radius:999px;
+  padding:8px 16px;font-size:14px;font-weight:800;color:var(--marinho)}
+.hero-card{background:var(--marinho);color:#F4EDDC;border-radius:26px;padding:38px 34px;box-shadow:var(--sombra)}
+.hero-card .aspas{font-family:'Fraunces',Georgia,serif;font-size:52px;line-height:.6;color:var(--dourado)}
+.hero-card blockquote{font-family:'Fraunces',Georgia,serif;font-size:25px;line-height:1.35;margin:14px 0 18px}
+.hero-card p{color:#C9D4E4;font-size:15.5px}
+.hero-card a{display:inline-block;margin-top:20px;color:var(--dourado-claro);font-weight:800;
+  border-bottom:2px solid var(--dourado);padding-bottom:2px}
+section{padding:76px 0}
+.sec-head{max-width:42em;margin-bottom:42px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);margin:12px 0 14px}
+.sec-head p{color:var(--suave);font-size:18px}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dor{background:var(--branco);border:1px solid #EFE5CF;border-radius:var(--raio);padding:30px 28px;box-shadow:0 10px 30px rgba(30,51,80,.06)}
+.dor .num{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-size:20px;font-weight:700}
+.dor h3{font-size:21px;margin:10px 0 10px}
+.dor p{color:var(--suave);font-size:16px}
+.areas{background:var(--branco);border-top:1px solid #EFE5CF;border-bottom:1px solid #EFE5CF}
+.area-linha{display:grid;grid-template-columns:72px 1fr 1.2fr;gap:22px;align-items:baseline;
+  padding:26px 6px;border-bottom:1px solid #F0E6D2}
+.area-linha:last-of-type{border-bottom:0}
+.area-linha .n{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-weight:700;font-size:20px}
+.area-linha h3{font-size:23px}
+.area-linha p{color:var(--suave)}
+.areas-cta{margin-top:36px;text-align:center}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.passo{background:var(--creme2);border-radius:var(--raio);padding:28px 24px}
+.passo .n{width:40px;height:40px;border-radius:50%;background:var(--marinho);color:var(--dourado-claro);
+  display:grid;place-items:center;font-weight:800;margin-bottom:16px}
+.passo h3{font-size:19px;margin-bottom:8px}
+.passo p{color:var(--suave);font-size:15.5px}
+.sobre{background:var(--creme2)}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.foto-arco{border-radius:999px 999px 26px 26px;overflow:hidden;box-shadow:var(--sombra);
+  border:6px solid var(--branco);max-width:420px;margin:0 auto}
+.foto-arco img{width:100%;height:auto}
+.sobre h2{font-size:clamp(28px,4vw,40px);margin:12px 0 16px}
+.sobre p{color:var(--suave);margin-bottom:16px;font-size:17.5px}
+.checks{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:700;color:var(--marinho)}
+.checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;
+  background:var(--dourado-claro);color:#7A5F0E;display:grid;place-items:center;font-size:14px;font-weight:800}
+.dif{background:var(--marinho);color:#F4EDDC}
+.dif h2{color:#fff}
+.dif .sec-head p{color:#C9D4E4}
+.dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif-card{border:1px solid rgba(234,217,168,.35);border-radius:var(--raio);padding:30px 28px}
+.dif-card h3{color:var(--dourado-claro);font-size:21px;margin-bottom:10px}
+.dif-card p{color:#C9D4E4;font-size:16px}
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(30px,4.5vw,44px);max-width:18em;margin:12px auto 16px}
+.cta-final p{color:var(--suave);font-size:18px;max-width:36em;margin:0 auto 30px}
+.contato{background:var(--branco);border-top:1px solid #EFE5CF}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.info-linha{padding:18px 0;border-bottom:1px solid #F0E6D2}
+.info-linha small{display:block;letter-spacing:.18em;text-transform:uppercase;font-size:11.5px;
+  font-weight:800;color:#9A7B14;margin-bottom:4px}
+.info-linha b{font-size:19px;color:var(--marinho)}
+.info-linha a{color:var(--marinho);font-weight:800}
+form{background:var(--creme);border:1px solid #EFE5CF;border-radius:26px;padding:34px 30px}
+form h3{font-size:24px;margin-bottom:8px}
+form p{color:var(--suave);font-size:15.5px;margin-bottom:22px}
+label{display:block;font-weight:800;font-size:14px;color:var(--marinho);margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px 16px;border:1px solid #E3D5B8;border-radius:13px;
+  font-family:inherit;font-size:16px;background:var(--branco);color:var(--texto)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--dourado);border-color:transparent}
+form .btn{width:100%;justify-content:center;margin-top:24px}
+footer{background:var(--marinho);color:#C9D4E4;padding:44px 0;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif;font-size:18px}
+footer a{color:var(--dourado-claro);font-weight:700}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;
+  background:var(--verde);display:grid;place-items:center;box-shadow:0 12px 30px rgba(31,168,85,.45)}
+.float-wa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .dor-grid,.dif-grid{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr 1fr}
+  .area-linha{grid-template-columns:48px 1fr}
+  .area-linha p{grid-column:2}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);
+    flex-direction:column;align-items:flex-start;padding:18px 22px;gap:16px;
+    border-bottom:1px solid #EDE2CC}
+  nav.aberto{display:flex}
+  .menu-btn{display:block}
+  .brand b{font-size:16px;white-space:normal}
+  .brand small{font-size:10px}
+  section{padding:56px 0}
+  .hero{padding:48px 0 52px}
+}
+@media(max-width:520px){.passos{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">YS</span>
+      <span><b>Dra. Yahallel Saldivar</b><small>Advocacia Previdenciária</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="nav-cta" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o%20previdenci%C3%A1ria." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Direito Previdenciário · Anápolis/GO</p>
+        <h1>Benefício previdenciário não é ajuda. É <em>proteção construída</em> com a sua contribuição.</h1>
+        <p class="lead">Você contribuiu por anos e agora precisa do INSS ao seu lado. A Dra. Yahallel Saldivar cuida do seu caso com acolhimento, clareza e formalização, para você entender cada passo sem juridiquês.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o%20previdenci%C3%A1ria." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn btn-claro" href="#areas">Ver áreas de atuação</a>
+        </div>
+        <div class="provas">
+          <span>OAB/GO 55531</span>
+          <span>Anápolis/GO</span>
+          <span>Avaliação 5,0 no Google</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="aspas">“</div>
+        <blockquote>Cuidar de um benefício do INSS costuma vir acompanhado de dúvida, pressa e muita insegurança.</blockquote>
+        <p>É por isso que o atendimento aqui é próximo: você sabe o que está acontecendo com o seu caso, do primeiro contato até a decisão.</p>
+        <a href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Começar a conversa</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Quando o INSS aperta</p>
+        <h2>Situações que tiram o seu sono e têm caminho jurídico</h2>
+        <p>Se você se reconhece em alguma destas situações, vale conversar antes de desistir do seu direito.</p>
+      </div>
+      <div class="dor-grid">
+        <div class="dor">
+          <div class="num">01</div>
+          <h3>Anos de contribuição e nenhuma certeza</h3>
+          <p>Você trabalhou a vida inteira, mas não sabe se já pode se aposentar, nem qual regra vale para o seu caso.</p>
+        </div>
+        <div class="dor">
+          <div class="num">02</div>
+          <h3>Doença ou acidente e a renda parou</h3>
+          <p>Quando a saúde impede você de trabalhar, cada mês sem benefício pesa no orçamento da família.</p>
+        </div>
+        <div class="dor">
+          <div class="num">03</div>
+          <h3>Um bebê a caminho e direitos por conhecer</h3>
+          <p>Muitas mães só descobrem o salário-maternidade depois que o prazo passou. Informação na hora certa muda tudo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2>Em que posso ajudar você</h2>
+        <p>Atuação focada em Direito Previdenciário, para o seu caso receber atenção de especialista.</p>
+      </div>
+      <div class="area-linha">
+        <div class="n">01</div>
+        <h3>Aposentadorias</h3>
+        <p>Análise do seu tempo de contribuição e do melhor caminho para você se aposentar com segurança.</p>
+      </div>
+      <div class="area-linha">
+        <div class="n">02</div>
+        <h3>Pensões</h3>
+        <p>Orientação para você e sua família nos momentos em que a proteção do INSS faz diferença.</p>
+      </div>
+      <div class="area-linha">
+        <div class="n">03</div>
+        <h3>Auxílio-doença e acidente</h3>
+        <p>Acompanhamento quando a doença ou um acidente afasta você do trabalho e da renda.</p>
+      </div>
+      <div class="area-linha">
+        <div class="n">04</div>
+        <h3>Salário-maternidade</h3>
+        <p>Informação clara e no tempo certo para você viver a chegada do bebê com tranquilidade.</p>
+      </div>
+      <div class="area-linha">
+        <div class="n">05</div>
+        <h3>Orientação previdenciária</h3>
+        <p>Uma conversa para você entender os seus direitos antes de tomar qualquer decisão.</p>
+      </div>
+      <div class="areas-cta">
+        <a class="btn" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Quero%20entender%20melhor%20os%20meus%20direitos%20no%20INSS." target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Um caminho simples, do primeiro contato à decisão</h2>
+      </div>
+      <div class="passos">
+        <div class="passo">
+          <div class="n">1</div>
+          <h3>Você chama no WhatsApp</h3>
+          <p>Conte a sua situação com as suas palavras, sem compromisso.</p>
+        </div>
+        <div class="passo">
+          <div class="n">2</div>
+          <h3>Análise do seu caso</h3>
+          <p>Os seus documentos e contribuições são avaliados com calma e atenção.</p>
+        </div>
+        <div class="passo">
+          <div class="n">3</div>
+          <h3>Explicação sem juridiquês</h3>
+          <p>Você entende as opções, os prazos e o que esperar de cada etapa.</p>
+        </div>
+        <div class="passo">
+          <div class="n">4</div>
+          <h3>Acompanhamento próximo</h3>
+          <p>Tudo formalizado e documentado, com você informado durante o processo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="foto-arco">
+        <img src="foto-yahallel.svg" alt="Dra. Yahallel Saldivar, advogada previdenciária em Anápolis" width="720" height="960">
+      </div>
+      <div>
+        <p class="eyebrow">Sobre a advogada</p>
+        <h2>Olá, sou a Dra. Yahallel Saldivar</h2>
+        <p>Advogada previdenciária em Anápolis/GO, à frente da Yahallel Saldivar Sociedade Individual de Advocacia, ativa desde 2022. Meu trabalho é transformar anos de contribuição em proteção real para você e sua família.</p>
+        <p>No escritório, tudo é feito com a devida formalização e pelos canais oficiais, para você ter segurança em cada etapa do seu caso.</p>
+        <ul class="checks">
+          <li>OAB/GO 55531</li>
+          <li>Sociedade Individual de Advocacia desde 2022</li>
+          <li>Avaliação 5,0 no Google, com depoimentos de clientes</li>
+          <li>Atendimento acolhedor, com explicação clara do seu caso</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar com a Dra. Yahallel</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dif">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Diferenciais</p>
+        <h2>Por que clientes confiam o caso aqui</h2>
+        <p>Atendimento e acolhimento são as palavras que mais aparecem nas avaliações de quem já foi atendido.</p>
+      </div>
+      <div class="dif-grid">
+        <div class="dif-card">
+          <h3>Acolhimento de verdade</h3>
+          <p>Você é ouvido com paciência, no seu ritmo, sem pressa e sem termos difíceis.</p>
+        </div>
+        <div class="dif-card">
+          <h3>Tudo formalizado</h3>
+          <p>Atos documentados e canais oficiais de contato, para a sua segurança jurídica.</p>
+        </div>
+        <div class="dif-card">
+          <h3>Especialista em INSS</h3>
+          <p>Foco total em Direito Previdenciário, do planejamento à conquista do benefício.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <p class="eyebrow">Precisa de orientação previdenciária?</p>
+      <h2>O seu direito não pode esperar a dúvida passar</h2>
+      <p>Chame no WhatsApp e conte a sua situação. Você recebe uma primeira orientação clara sobre os próximos passos.</p>
+      <a class="btn" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Preciso%20de%20orienta%C3%A7%C3%A3o%20previdenci%C3%A1ria." target="_blank" rel="noopener">Começar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="wrap contato-grid">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 style="font-size:clamp(28px,4vw,40px);margin:12px 0 14px">Fale com a Dra. Yahallel</h2>
+        <p style="color:var(--suave);font-size:18px">O canal mais rápido é o WhatsApp. Se preferir, preencha o formulário ao lado e a mensagem chega organizada para você.</p>
+        <div class="info-linha">
+          <small>WhatsApp</small>
+          <a href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F" target="_blank" rel="noopener">(62) 99558-5038</a>
+        </div>
+        <div class="info-linha">
+          <small>Cidade</small>
+          <b>Anápolis/GO</b>
+        </div>
+        <div class="info-linha">
+          <small>Instagram</small>
+          <a href="https://www.instagram.com/advogada_yahallel" target="_blank" rel="noopener">@advogada_yahallel</a>
+        </div>
+        <div class="info-linha">
+          <small>Registro profissional</small>
+          <b>OAB/GO 55531</b>
+        </div>
+      </div>
+      <form id="formContato">
+        <h3>Peça uma orientação</h3>
+        <p>Preencha e envie pelo WhatsApp. A mensagem chega pronta, com as suas informações organizadas.</p>
+        <label for="nome">Seu nome</label>
+        <input id="nome" type="text" placeholder="Como posso chamar você?" autocomplete="name">
+        <label for="assunto">Assunto</label>
+        <select id="assunto">
+          <option>Aposentadoria</option>
+          <option>Pensão</option>
+          <option>Auxílio-doença ou acidente</option>
+          <option>Salário-maternidade</option>
+          <option>Outro benefício do INSS</option>
+        </select>
+        <label for="mensagem">Mensagem (opcional)</label>
+        <textarea id="mensagem" rows="4" placeholder="Conte um pouco da sua situação"></textarea>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b>Dra. Yahallel Saldivar</b><br>
+      Advocacia Previdenciária · OAB/GO 55531 · Anápolis/GO
+    </div>
+    <div>
+      <a href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F" target="_blank" rel="noopener">WhatsApp (62) 99558-5038</a><br>
+      <a href="https://www.instagram.com/advogada_yahallel" target="_blank" rel="noopener">@advogada_yahallel</a>
+    </div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5562995585038?text=Ol%C3%A1%2C%20Dra.%20Yahallel%2C%20tudo%20bem%3F%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7L5 29l7.3-1.9c1.2.4 2.4.6 3.7.6 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.2-4.2-.9-3.6-1.4-5.8-5-6-5.3-.2-.2-1.4-1.9-1.4-3.6s.9-2.5 1.2-2.9c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.7 1.3c.3.2.5.3.6.4 0 .1 0 .8-.3 1.5z"/></svg>
+</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('aberto');
+});
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('nav').classList.remove('aberto');});
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var assunto=document.getElementById('assunto').value;
+  var mensagem=document.getElementById('mensagem').value.trim();
+  var texto='Olá, Dra. Yahallel, tudo bem?';
+  if(nome){texto+=' Meu nome é '+nome+'.';}
+  texto+=' Assunto: '+assunto+'.';
+  if(mensagem){texto+=' '+mensagem;}
+  texto+=' Gostaria de orientação previdenciária.';
+  window.open('https://wa.me/5562995585038?text='+encodeURIComponent(texto),'_blank');
+});
+</script>
+</body>
+</html>
